@@ -1,3 +1,3 @@
 const process = require("process");
 
-console.log(process);
+console.log(process.env.NAME);
